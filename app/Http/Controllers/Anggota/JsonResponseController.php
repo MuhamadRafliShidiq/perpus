@@ -4,7 +4,7 @@ namespace App\Http\Controllers\Anggota;
 
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
-use App\BookUser;
+use App\Models\BookUser;
 use Illuminate\Support\Facades\DB;
 
 class JsonResponseController extends Controller

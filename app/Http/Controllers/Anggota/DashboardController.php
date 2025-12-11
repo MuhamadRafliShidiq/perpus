@@ -2,11 +2,11 @@
 
 namespace App\Http\Controllers\Anggota;
 
-use App\BookUser;
+use App\Models\BookUser;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
 use Illuminate\Support\Facades\DB;
-use App\AuthenticateLog;
+use App\Models\AuthenticateLog;
 
 class DashboardController extends Controller
 {

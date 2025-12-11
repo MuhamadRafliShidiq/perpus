@@ -2,11 +2,11 @@
 
 namespace App\Http\Controllers\Operator;
 
-use App\Book;
-use App\BookUser;
+use App\Models\Book;
+use App\Models\BookUser;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
-use App\User;
+use App\Models\User;
 
 class BookUserController extends Controller
 {

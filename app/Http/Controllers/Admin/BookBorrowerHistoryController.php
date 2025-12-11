@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers\Admin;
 
-use App\BookUser;
+use App\Models\BookUser;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
 use Illuminate\Support\Facades\DB;

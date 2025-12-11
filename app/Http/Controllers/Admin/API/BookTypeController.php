@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers\Admin\API;
 
-use App\BookType;
+use App\Models\BookType;
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
 use Symfony\Component\HttpFoundation\Response;

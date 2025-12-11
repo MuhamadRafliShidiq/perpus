@@ -2,13 +2,13 @@
 
 namespace App\Http\Controllers\Admin;
 
-use App\AuthenticateLog;
-use App\Book;
-use App\BookType;
-use App\BookUser;
+use App\Models\AuthenticateLog;
+use App\Models\Book;
+use App\Models\BookType;
+use App\Models\BookUser;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
-use App\User;
+use App\Models\User;
 
 class DashboardController extends Controller
 {

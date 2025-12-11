@@ -2,11 +2,11 @@
 
 namespace App\Http\Controllers\Operator;
 
-use App\Book;
+use App\Models\Book;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
-use App\BookUser;
-use App\User;
+use App\Models\BookUser;
+use App\Models\User;
 
 class JsonResponseController extends Controller
 {
